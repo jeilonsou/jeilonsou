@@ -1,6 +1,5 @@
 ## Hi there 👋
 
-<!--
 - 🌱 I’m currently learning at Bataan Peninsula State University-Main Campus
 
 - 20
@@ -8,4 +7,3 @@
 
 - Facebook: Jayronss Nillo
 - Email: jayronssnillo20@gmail.com
--->
